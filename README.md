@@ -3,19 +3,19 @@
 <h1>Alfi Fauzan</h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=34B385&center=true&vCenter=true&width=640&height=30&lines=Full-Stack+Web+Engineer;Offline-First+Android+Builder;AI+Agent+%26+CLI+Architect;Creator+of+SpecFlow" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=2A8C6A&center=true&vCenter=true&width=640&height=30&lines=Full-Stack+Web+Engineer;Offline-First+Android+Builder;AI+Agent+%26+CLI+Architect;Creator+of+SpecFlow" />
-  <img alt="Alfi Fauzan" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=2A8C6A&center=true&vCenter=true&width=640&height=30&lines=Full-Stack+Web+Engineer;Offline-First+Android+Builder;AI+Agent+%26+CLI+Architect;Creator+of+SpecFlow" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=34B385&center=true&vCenter=true&width=520&height=30&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+App+Developer;UI+%26+System+Builder" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=2A8C6A&center=true&vCenter=true&width=520&height=30&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+App+Developer;UI+%26+System+Builder" />
+  <img alt="Alfi Fauzan" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=2A8C6A&center=true&vCenter=true&width=520&height=30&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+App+Developer;UI+%26+System+Builder" />
 </picture>
 
-<p>Building web platforms, offline-first Android apps, and AI developer tooling from Indonesia.</p>
+<p>Software Developer from Indonesia focused on building clean web applications, mobile apps, and reliable software systems.</p>
 
 <p>
   <samp>
+    <a href="#about">About</a> ·
     <a href="#projects">Projects</a> ·
-    <a href="#tech-stack">Tech Stack</a> ·
-    <a href="#activity">Activity</a> ·
-    <a href="https://specflow.alfifauzan897.workers.dev">SpecFlow ↗</a>
+    <a href="#tech-stack--skills">Tech Stack &amp; Skills</a> ·
+    <a href="#activity">Activity</a>
   </samp>
 </p>
 
@@ -23,9 +23,17 @@
 
 ---
 
+### About
+
+- Software Developer working across **full-stack web**, **Android mobile apps**, and **backend systems**.
+- Focused on clean architecture, offline-first reliability, and minimalist user interfaces.
+- Always learning modern technologies and applying practical engineering best practices.
+
+---
+
 ### Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Alfifauzan14/specflow">
@@ -33,7 +41,7 @@
       </a>
       <br/><br/>
       <strong><a href="https://github.com/Alfifauzan14/specflow">SpecFlow</a></strong><br/>
-      <sub>Spec-driven 8-skill AI coding pipeline &amp; CLI</sub><br/><br/>
+      <sub>Spec-driven AI coding pipeline &amp; CLI</sub><br/><br/>
       <code>TypeScript</code> <code>React</code> <code>Three.js</code> <code>Cloudflare</code><br/>
       <sub><a href="https://github.com/Alfifauzan14/specflow">Repo</a> · <a href="https://specflow.alfifauzan897.workers.dev">Live Demo ↗</a></sub>
     </td>
@@ -100,7 +108,7 @@
       <br/><br/>
       <strong><a href="https://github.com/Alfifauzan14/soul_coffe">Soul Coffe</a></strong><br/>
       <sub>Online coffee storefront &amp; product catalog</sub><br/><br/>
-      <code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code> <code>Framer Motion</code><br/>
+      <code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code> <code>Motion</code><br/>
       <sub><a href="https://github.com/Alfifauzan14/soul_coffe">Repo</a> · <a href="https://soul-coffe.vercel.app">Live Demo ↗</a></sub>
     </td>
     <td width="50%" align="center" valign="top">
@@ -118,15 +126,22 @@
 
 ---
 
-### Tech Stack
+### Tech Stack & Skills
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,php,laravel,kotlin,postgres,mysql,sqlite,supabase,nodejs,cloudflare,vercel,vitest,git,github&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,php,laravel,kotlin,postgres,mysql,sqlite,supabase,nodejs,cloudflare,vercel,vitest,git,github&perline=10&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,php,laravel,kotlin,postgres,mysql,sqlite,supabase,nodejs,cloudflare,vercel,vitest,git,github&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cphp%2Claravel%2Ckotlin%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cnodejs%2Ccloudflare%2Cvercel%2Cvitest%2Cgit%2Cgithub&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cphp%2Claravel%2Ckotlin%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cnodejs%2Ccloudflare%2Cvercel%2Cvitest%2Cgit%2Cgithub&perline=10&theme=light" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cphp%2Claravel%2Ckotlin%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cnodejs%2Ccloudflare%2Cvercel%2Cvitest%2Cgit%2Cgithub&perline=10&theme=dark" />
   </picture>
 </div>
+
+<br/>
+
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js, Framer Motion
+- **Mobile:** React Native, Expo, Kotlin, Offline-First SQLite, CameraX / ML Kit
+- **Backend & Database:** Node.js, PHP, Laravel, Blade, PostgreSQL, Supabase, MySQL, Pusher
+- **Tools & Deployment:** Cloudflare Workers, Vercel, Vitest, Playwright, Git, GitHub Actions
 
 ---
 
@@ -137,13 +152,5 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alfifauzan14/Alfifauzan14/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alfifauzan14/Alfifauzan14/output/pacman-contribution-graph.svg" />
     <img alt="Contribution activity graph" src="https://raw.githubusercontent.com/Alfifauzan14/Alfifauzan14/output/pacman-contribution-graph.svg" />
-  </picture>
-
-  <br/><br/>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2600&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=24&lines=%24+npx+%40alfifauzan%2Fspecflow+init;%24+npx+%40alfifauzan%2Fspecflow+doctor+--strict" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2600&pause=1400&color=5A626A&center=true&vCenter=true&width=640&height=24&lines=%24+npx+%40alfifauzan%2Fspecflow+init;%24+npx+%40alfifauzan%2Fspecflow+doctor+--strict" />
-    <img alt="SpecFlow CLI" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2600&pause=1400&color=5A626A&center=true&vCenter=true&width=640&height=24&lines=%24+npx+%40alfifauzan%2Fspecflow+init;%24+npx+%40alfifauzan%2Fspecflow+doctor+--strict" />
   </picture>
 </div>

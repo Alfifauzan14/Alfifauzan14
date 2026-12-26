@@ -1,6 +1,10 @@
 <div align="center">
 
-<h1>Alfi Fauzan</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=180&section=header&text=Alfi%20Fauzan&fontSize=46&fontColor=F0F6FC&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=16&descAlignY=58&descColor=34B385&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=181C20&height=180&section=header&text=Alfi%20Fauzan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=16&descAlignY=58&descColor=34B385&animation=fadeIn" />
+  <img alt="Alfi Fauzan Header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=181C20&height=180&section=header&text=Alfi%20Fauzan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=16&descAlignY=58&descColor=34B385&animation=fadeIn" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=34B385&center=true&vCenter=true&width=520&height=30&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+App+Developer;UI+%26+System+Builder" />

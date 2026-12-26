@@ -36,24 +36,31 @@
 
 ### 👨‍💻 About Me
 
+<div align="center">
+
+<strong>What I Do</strong>
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>What I Do</strong><br/><br/>
-      🌐 &nbsp;Build modern and responsive web applications<br/>
-      📱 &nbsp;Develop user-friendly mobile apps<br/>
-      🗄️ &nbsp;Design databases and backend systems<br/>
-      🚀 &nbsp;Deploy and maintain applications
-    </td>
-    <td width="50%" valign="top">
-      <strong>How I Work</strong><br/><br/>
-      📐 &nbsp;Plan carefully before writing code<br/>
-      🧹 &nbsp;Write clean and maintainable code<br/>
-      🧪 &nbsp;Test thoroughly before release<br/>
-      🤝 &nbsp;Collaborate well and keep learning
-    </td>
+    <td width="25%" align="center" valign="top"><h3>🌐</h3><strong>Web Development</strong><br/><sub>Modern &amp; responsive web apps</sub></td>
+    <td width="25%" align="center" valign="top"><h3>📱</h3><strong>Mobile Development</strong><br/><sub>User-friendly mobile apps</sub></td>
+    <td width="25%" align="center" valign="top"><h3>🗄️</h3><strong>Backend &amp; Database</strong><br/><sub>Reliable server-side systems</sub></td>
+    <td width="25%" align="center" valign="top"><h3>🚀</h3><strong>Deployment</strong><br/><sub>Launch &amp; maintain applications</sub></td>
   </tr>
 </table>
+
+<strong>How I Work</strong>
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top"><h3>📐</h3><strong>Plan First</strong><br/><sub>Think it through before coding</sub></td>
+    <td width="25%" align="center" valign="top"><h3>🧹</h3><strong>Clean Code</strong><br/><sub>Readable &amp; maintainable code</sub></td>
+    <td width="25%" align="center" valign="top"><h3>🧪</h3><strong>Quality</strong><br/><sub>Tested well before release</sub></td>
+    <td width="25%" align="center" valign="top"><h3>🤝</h3><strong>Teamwork</strong><br/><sub>Collaborate &amp; keep learning</sub></td>
+  </tr>
+</table>
+
+</div>
 
 ---
 

@@ -40,17 +40,17 @@
   <tr>
     <td width="50%" valign="top">
       <strong>What I Do</strong><br/><br/>
-      🌐 &nbsp;Build full-stack web apps with React, Next.js &amp; Laravel<br/>
-      📱 &nbsp;Develop offline-first Android apps with React Native<br/>
-      🗄️ &nbsp;Design databases &amp; APIs with PostgreSQL, Supabase &amp; MySQL<br/>
-      🚀 &nbsp;Deploy and maintain apps on Vercel &amp; Cloudflare
+      🌐 &nbsp;Build modern and responsive web applications<br/>
+      📱 &nbsp;Develop user-friendly mobile apps<br/>
+      🗄️ &nbsp;Design databases and backend systems<br/>
+      🚀 &nbsp;Deploy and maintain applications
     </td>
     <td width="50%" valign="top">
       <strong>How I Work</strong><br/><br/>
-      📐 &nbsp;Plan requirements and data models before coding<br/>
-      🧹 &nbsp;Write clean, readable and maintainable code<br/>
-      🧪 &nbsp;Test with Vitest &amp; Playwright before shipping<br/>
-      🤝 &nbsp;Communicate clearly and learn new tech quickly
+      📐 &nbsp;Plan carefully before writing code<br/>
+      🧹 &nbsp;Write clean and maintainable code<br/>
+      🧪 &nbsp;Test thoroughly before release<br/>
+      🤝 &nbsp;Collaborate well and keep learning
     </td>
   </tr>
 </table>

@@ -23,10 +23,10 @@
 
 <table>
   <tr>
-    <td align="center" width="160"><h2>8</h2><sub>Public Projects</sub></td>
-    <td align="center" width="160"><h2>5</h2><sub>Live Deployments</sub></td>
-    <td align="center" width="160"><h2>2</h2><sub>Android Apps</sub></td>
-    <td align="center" width="160"><h2>1</h2><sub>Open-Source CLI on npm</sub></td>
+    <td align="center" width="160"><h3>8</h3><sub>Public Projects</sub></td>
+    <td align="center" width="160"><h3>5</h3><sub>Live Deployments</sub></td>
+    <td align="center" width="160"><h3>2</h3><sub>Android Apps</sub></td>
+    <td align="center" width="160"><h3>1</h3><sub>Open-Source CLI on npm</sub></td>
   </tr>
 </table>
 
@@ -36,32 +36,9 @@
 
 ### 👨‍💻 About Me
 
-<div align="center">
+I'm a Software Developer from Indonesia who enjoys turning ideas into useful, well-crafted digital products. I work across web, mobile, and backend development — from designing the user interface to building the systems behind it.
 
-<strong>What I Do</strong>
-
-<table>
-  <tr>
-    <td width="25%" align="center" valign="top"><h3>🌐</h3><strong>Web Development</strong><br/><sub>Modern &amp; responsive web apps</sub></td>
-    <td width="25%" align="center" valign="top"><h3>📱</h3><strong>Mobile Development</strong><br/><sub>User-friendly mobile apps</sub></td>
-    <td width="25%" align="center" valign="top"><h3>🗄️</h3><strong>Backend &amp; Database</strong><br/><sub>Reliable server-side systems</sub></td>
-    <td width="25%" align="center" valign="top"><h3>🚀</h3><strong>Deployment</strong><br/><sub>Launch &amp; maintain applications</sub></td>
-  </tr>
-</table>
-
-<strong>How I Work</strong>
-
-<table>
-  <tr>
-    <td width="25%" align="center" valign="top"><h3>📐</h3><strong>Plan First</strong><br/><sub>Think it through before coding</sub></td>
-    <td width="25%" align="center" valign="top"><h3>🧹</h3><strong>Clean Code</strong><br/><sub>Readable &amp; maintainable code</sub></td>
-    <td width="25%" align="center" valign="top"><h3>🧪</h3><strong>Quality</strong><br/><sub>Tested well before release</sub></td>
-    <td width="25%" align="center" valign="top"><h3>🤝</h3><strong>Teamwork</strong><br/><sub>Collaborate &amp; keep learning</sub></td>
-  </tr>
-</table>
-
-</div>
-
+I care about writing clean and maintainable code, creating simple and intuitive user experiences, and delivering work that is reliable. I enjoy collaborating with others, solving real problems, and continuously learning new technologies to grow as a developer.
 ---
 
 ### ⭐ Featured Project
